@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "email": "admin@housepredictor.com",
+    "full_name": "System Administrator",
+    "created_date": "2025-08-19T23:35:17.027589",
+    "last_login": "2025-09-05T14:26:09.021718",
+    "role": "admin",
+    "predictions_count": 11
+  },
+  "demo": {
+    "password": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+    "email": "demo@housepredictor.com",
+    "full_name": "Demo User",
+    "created_date": "2025-08-19T23:35:17.027601",
+    "last_login": "2025-09-04T23:50:57.163500",
+    "role": "user",
+    "predictions_count": 9
+  },
+  "ul123": {
+    "password": "1e5ab00d29bd44e62923f31d492014a5a58de83d497b4faf1ec5b5daa0fb8de5",
+    "email": "ul@gmail.com",
+    "full_name": "utsavlaal",
+    "created_date": "2025-08-25T11:41:21.900735",
+    "last_login": "2025-08-25T11:41:45.947081",
+    "role": "user",
+    "predictions_count": 1
+  }
+}
